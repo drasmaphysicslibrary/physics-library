@@ -92,3 +92,7 @@ summary{cursor:pointer}
 @media(max-width:900px){.wrap{width:calc(100% - 50px)}.hero-grid{gap:30px}.hero h1{font-size:clamp(3.8rem,9vw,5.6rem)}.hero-actions{gap:10px 16px}.app-summary{grid-template-columns:60px minmax(0,1fr) auto;gap:11px}.app-summary img{width:60px;height:60px}}
 @media(max-width:700px){.wrap{width:calc(100% - 32px)}.header-content{width:100%;padding:10px 16px 0;display:grid;grid-template-columns:1fr auto;gap:9px;min-height:0}.brand img{width:37px;height:37px}.header-content nav{grid-row:2;grid-column:1/-1;gap:17px;border-top:1px solid var(--line);padding:9px 0 12px}.header-content nav a{font-size:.87rem}.nav-cta{font-size:.86rem;padding:6px 9px}.hero-grid{grid-template-columns:1fr;gap:25px;padding-block:37px 32px}.hero h1{font-size:clamp(4rem,12vw,5.65rem)}.hero-text{font-size:1.02rem}.hero-visual{min-height:0;border-radius:12px}.hero-visual figcaption{left:10px;bottom:10px;font-size:.66rem}.section-intro{align-items:start;flex-direction:column;gap:7px;margin-bottom:17px}.download-grid,.guide-grid,.feature-grid,.about-layout{grid-template-columns:1fr}.download-card,.guide-card,.guide-note{padding:18px}.downloads,.faq,.page-content,.reading-section,.sub-hero{padding-block:34px}.feature-grid{gap:17px}.footer-content{align-items:flex-start;flex-direction:column;gap:16px}.footer-content nav{gap:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.about-sidebar{display:grid;gap:20px}
+.contact-email{overflow-wrap:anywhere}
+#contact{scroll-margin-top:16px}
